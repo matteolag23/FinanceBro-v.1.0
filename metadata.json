@@ -1,0 +1,10 @@
+{
+  "name": "FinanceBro",
+  "description": "Un'applicazione intelligente per la gestione del bilancio personale con categorizzazione automatica delle transazioni, raccomandazioni di risparmio personalizzate tramite intelligenza artificiale, importazione di fogli Excel di bilancio e supporto per l'aggiunta di foto di scontrini.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

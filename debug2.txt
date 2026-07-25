@@ -1,0 +1,10 @@
+        </main>
+
+        {/* Footer copyright */}
+        <footer className="bg-white border-t border-slate-200 py-5 text-center text-xs text-slate-400 shrink-0" id="app-footer">
+          <p>© 2026 FinanceBro. {lang === "it" ? "Creato con Intelligenza Artificiale." : "Powered by Artificial Intelligence."}</p>
+        </footer>
+      </div>
+    </div>
+  );
+}

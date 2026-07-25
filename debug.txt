@@ -1,0 +1,23 @@
+
+            {activeTab === "settings" && (
+              <SettingsView 
+                lang={lang}
+                setLang={setLang}
+                theme={theme}
+                setTheme={setTheme}
+                onResetData={handleResetAllData}
+                onUpdateUserName={(name) => {
+                  if (user) {
+                    const updated = { ...user, displayName: name };
+                    setUser(updated);
+                  }
+                }}
+                onLogout={() => setUser(null)}
+                user={user}
+              />
+            )}
+            {activeTab === "goals" && (
+              <SavingsGoalsView
+                transactions={filteredTransactions}
+                goals={savingsGoals}
+                lang={lang}
